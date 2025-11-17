@@ -10,12 +10,11 @@ function Showfinal() {
   var sum = parm1 + parm2 + parm3 + parm4 + parm5;
   var avg = sum / 5;
   if (
-    avg <= 5 &&
-    parm1 <= 5 &&
-    parm2 <= 5 &&
-    parm3 <= 5 &&
-    parm4 <= 5 &&
-    parm5 <= 5
+    parm1 >=0  &&
+    parm2 >=0 &&
+    parm3 >=0 &&
+    parm4 >=0&&
+    parm5 >=0
   ) {
     finalscore.style.color = "Green";
     finalscore.value = `Final Score: ${avg}`;
@@ -27,3 +26,4 @@ function Showfinal() {
 
 // attach event listener (preferred over inline onclick)
 btnCheck.addEventListener("click", Showfinal);
+
