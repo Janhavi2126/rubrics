@@ -1,0 +1,53 @@
+* {
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+}
+body {
+  background-color: pink;
+}
+.heading {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  background-color: white;
+  padding: 5vh;
+  align-items: center;
+}
+.input {
+  padding: 1vh;
+}
+.input input {
+  padding-left: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 2vh;
+  margin-left: 5vh;
+  height: 3vh;
+  width: 20vh;
+  border-radius: 1vh;
+}
+.btnCheck input {
+  width: 20vh;
+  height: 5vh;
+  border-radius: 5vh;
+  transform: 3s all;
+  color: red;
+}
+.btnCheck input:hover {
+  background-color: red;
+  color: white;
+  box-shadow: 0 0 10px red;
+}
+.output {
+  margin: 5vh;
+}
+.output h1 input {
+  width: 100%;
+  height: 100%;
+  background-color: pink;
+  border: none;
+  font-size: 30px;
+  font-weight: bolder;
+}
